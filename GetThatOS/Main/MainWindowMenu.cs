@@ -42,7 +42,7 @@ namespace GetThatOS.Main
         public MainWindowMenu()
         {
             Console.WriteLine("GetThatOS");
-            Console.WriteLine("1.0.0");
+            Console.WriteLine("1.0.1");
             InitializeComponent();
         }
 
@@ -53,14 +53,14 @@ namespace GetThatOS.Main
             DisableUnwantedButtons();
             GetDocs();
             updateCheck();
-            this.Text = $"GetThatOS 1.0.0 | {Environment.OSVersion}";
+            this.Text = $"GetThatOS 1.0.1 | {Environment.OSVersion}";
             flowLayoutPanel3.Controls.SetChildIndex(button2, 0);
             flowLayoutPanel3.Controls.SetChildIndex(button4, 1);
         }
 
         public async void updateCheck() // code from miniusbhater/SierraOSHelper/blob/main/SierraOSHelper/Log.cs
         {
-            string current = "1.0.0";
+            string current = "1.0.1";
             try
             {
                 string gistUrl = "https://gist.githubusercontent.com/miniusbhater/8c54ee1658f95d84fc2a6cb0c1cb3de3/raw/gistfile1.txt";
@@ -279,10 +279,10 @@ namespace GetThatOS.Main
                 [SelectedOS.Windows2000] = ("https://github.com/miniusbhater/diskimages/releases/download/2k/5.00.2195.1_x86fre_Professional_en-us-W2PFPP_EN.iso", "Win2k.iso"),
                 [SelectedOS.Windows98] = ("https://github.com/miniusbhater/diskimages/releases/download/98/Windows.98.Second.Edition.iso", "Windows.98.Second.Edition.iso"),
                 [SelectedOS.Windows95] = ("https://github.com/miniusbhater/diskimages/releases/download/95/windows95b.iso", "windows95.iso"),
-                [SelectedOS.MacOS27] = ("https://swcdn.apple.com/content/downloads/08/22/140-31668-A_UOOEA5WMR8/yx13s8l4tygi9n1ar7rxhrhpn9t04wvk1n/InstallAssistant.pkg", "InstallAssistant27.pkg"),
-                [SelectedOS.MacOS26] = ("https://swcdn.apple.com/content/downloads/22/07/122-84023-A_RQPL3GX2L6/l6vt7agjz206oaiyhvc0a4wupeffjk36st/InstallAssistant.pkg", "InstallAssistant26.pkg"),
-                [SelectedOS.MacOS15] = ("https://swcdn.apple.com/content/downloads/08/08/122-77920-A_24DGKW16ZQ/p2g06dyhtgf9mgf2yt1p4ihzvkkk91qvlf/InstallAssistant.pkg", "InstallAssistant15.pkg"),
-                [SelectedOS.MacOS14] = ("https://swcdn.apple.com/content/downloads/61/03/122-77891-A_GYK4YJ2CRM/8xrsgsownndvprmza1q0cvbsppw3ohtk85/InstallAssistant.pkg", "InstallAssistant14.pkg"),
+                [SelectedOS.MacOS27] = ("https://swcdn.apple.com/content/downloads/24/30/142-00150-A_NN7KLN02XR/d5gollqznwb17c2oo9h9rr4un4o1qt038y/InstallAssistant.pkg", "InstallAssistant27.pkg"),
+                [SelectedOS.MacOS26] = ("https://swcdn.apple.com/content/downloads/37/33/140-93587-A_GRFFH93NOL/f944yaqo1cjhh2m0kxrl0zhcpg9yb9qphv/InstallAssistant.pkg", "InstallAssistant26.pkg"),
+                [SelectedOS.MacOS15] = ("https://swcdn.apple.com/content/downloads/16/08/140-85388-A_3LX3Q36I6P/zxod6nr7zkovvsml6s628z44gdbc4exa5p/InstallAssistant.pkg", "InstallAssistant15.pkg"),
+                [SelectedOS.MacOS14] = ("https://swcdn.apple.com/content/downloads/13/30/140-88558-A_TN3FIE7J63/p61cqj3ktmcqilz3q64ls4ekp1os9c8qbp/InstallAssistant.pkg", "InstallAssistant14.pkg"),
                 [SelectedOS.MacOS13] = ("https://swcdn.apple.com/content/downloads/09/46/093-22004-A_QNZEDC334I/phigx2zvoggml6sh79my4y51fnvgy8hix4/InstallAssistant.pkg", "InstallAssistant13.pkg"),
                 [SelectedOS.MacOS12] = ("https://swcdn.apple.com/content/downloads/46/57/052-60131-A_KM2RH04C2D/9yzvba1uvpem2wuo95r459qno57qaizwf2/InstallAssistant.pkg", "InstallAssistant12.pkg"),
                 [SelectedOS.MacOS11] = ("http://swcdn.apple.com/content/downloads/14/38/042-45246-A_NLFOFLCJFZ/jk992zbv98sdzz3rgc7mrccjl3l22ruk1c/InstallAssistant.pkg", "InstallAssistant11.pkg"),
